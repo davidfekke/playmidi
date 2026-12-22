@@ -119,6 +119,11 @@ jobs:
           mkdir -p dist/assets
           cp README.md dist/
           cp assets/GeneralUser-GS-LICENSE.txt dist/assets/
+          for file in assets/*.mid assets/*.midi; do
+            if [ -f "$file" ]; then
+              cp "$file" dist/assets/
+            fi
+          done
           case "$RUNNER_OS" in
             Windows)
               cp target/release/playmidi.exe dist/
