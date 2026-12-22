@@ -158,7 +158,7 @@ jobs:
           path: |
             Merry-MIDI-Windows-x64.zip
             Merry-MIDI-Linux-x64.tar.gz
-            Merry-MIDI-macOS-*.tar.gz
+            Merry-MIDI-macOS-*.zip
           if-no-files-found: error
 
   release:
